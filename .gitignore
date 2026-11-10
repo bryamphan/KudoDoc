@@ -1,0 +1,6 @@
+# Created by the tools while they build or install packages.
+# These can be recreated, so Git does not need to save them.
+backend/bin/
+backend/obj/
+frontend/node_modules/
+frontend/dist/
