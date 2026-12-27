@@ -22,4 +22,11 @@ public class WeatherForecastController : ControllerBase
         })
         .ToArray();
     }
+
+    [HttpGet("health")]
+    public IActionResult Health()
+    {
+        return Ok("I am running!");
+    }
 }
+
